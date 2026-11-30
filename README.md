@@ -5,8 +5,12 @@ Business analysis of in-store sales for EmporiUm, a student bookstore chain,
 using Python (pandas, NumPy, Matplotlib) in a Jupyter Notebook.
 
 ## Territories Analyzed
-- Territory: [NY]
-- Territory: [NJ]
+- New York (NY)
+- New Jersey (NJ)
+
+## Files
+- `lastname_sales_analysis.ipynb`: core marketing analysis (to be added)
 
 ## Video Walkthrough
+Link to be added
 
