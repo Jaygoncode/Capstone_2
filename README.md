@@ -17,7 +17,7 @@ Analysis of in-store sales for EmporiUm, a student bookstore chain, using Python
 - October 2025 was the busiest month in both territories.
 
 ## Video Walkthrough
-Link to be added
+https://youtu.be/1R7mRYuG6ew
 
 
 
